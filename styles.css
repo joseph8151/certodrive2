@@ -20,11 +20,11 @@ button { cursor: pointer; }
   --text: #2A211C;
   --mute: #7A6558;
   --line: #F0D9C8;
-  --ink: #C4512C;
+  --ink: #1F4D3A;
   --white: #FFFFFF;
   --danger: #A23B2E;
 
-  --ink-rgb: 196, 81, 44;
+  --ink-rgb: 31, 77, 58;
 
   --radius: 4px;
   --radius-sm: 4px;
@@ -418,10 +418,11 @@ section[id] { scroll-margin-top: 100px; }
 
 /* ---- Premium Chauffeur Service ---- */
 :root {
-  --prem-bg: #141417;
-  --prem-bg-sub: #1C1F26;
+  --prem-bg: #0F1F17;
+  --prem-bg-sub: #16281F;
   --prem-ivory: #F4F1EA;
-  --prem-navy: #1B2A4A;
+  --prem-navy: #2F5E47;
+  --prem-gold: #D4B678;
   --prem-line: rgba(244, 241, 234, 0.14);
   --prem-mute: rgba(244, 241, 234, 0.64);
 }
@@ -546,7 +547,7 @@ section[id] { scroll-margin-top: 100px; }
 .trust-stat svg {
   width: 26px;
   height: 26px;
-  stroke: #E7A98C;
+  stroke: var(--prem-gold);
   stroke-width: 1.6;
   flex-shrink: 0;
 }
